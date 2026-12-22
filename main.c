@@ -16,3 +16,8 @@ void can(void)
 	//quart commit
 	return 0;
 }
+
+void uart(void)
+{
+	
+}
